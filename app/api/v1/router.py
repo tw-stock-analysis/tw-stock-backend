@@ -5,10 +5,12 @@ from app.api.v1.endpoints import (
     health,
     instruments,
     lab,
+    practice,
     research,
     security_identity,
     stocks,
     twse,
+    watchlists,
     workspace,
 )
 from app.schemas.common import ErrorResponse
@@ -27,3 +29,6 @@ router.include_router(workspace.router)
 router.include_router(lab.router)
 
 router.include_router(security_identity.router)
+
+router.include_router(watchlists.router)
+router.include_router(practice.router)
